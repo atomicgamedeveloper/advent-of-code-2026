@@ -23,7 +23,7 @@ bool is_a_tree(char c) {
     return c == '#';
 }
 
-bool is_a_tree(vector<string> map, pair<int, int> location) {
+bool is_a_tree(vector<string>& map, pair<int, int> location) {
     return map[location.first][location.second] == '#';
 }
 
